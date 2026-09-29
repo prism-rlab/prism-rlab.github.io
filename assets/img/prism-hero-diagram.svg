@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">PRISM uncertainty quantification and decision support diagram</title>
+  <desc id="desc">A clean block diagram showing data and structure feeding Bayesian uncertainty quantification, which informs decision context.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#526271"/>
+    </marker>
+    <linearGradient id="bandGradient" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#1c7772" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#653b7a" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="decisionGradient" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#b35417" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#1f4f6f" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#14212b" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .label {
+        fill: #14212b;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 22px;
+        font-weight: 800;
+      }
+
+      .small {
+        fill: #526271;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .micro {
+        fill: #526271;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .math {
+        fill: #653b7a;
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: 22px;
+        font-weight: 700;
+      }
+
+      .panel {
+        fill: #ffffff;
+        stroke: #d9e2ea;
+        stroke-width: 1.5;
+      }
+
+      .axis {
+        stroke: #8aa0af;
+        stroke-width: 1.4;
+        stroke-linecap: round;
+      }
+
+      .flow {
+        fill: none;
+        stroke: #526271;
+        stroke-width: 2.2;
+        marker-end: url(#arrow);
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="560" rx="0" fill="#fbfcfd"/>
+  <path d="M55 94 H845" stroke="#d9e2ea" stroke-width="1"/>
+  <path d="M55 466 H845" stroke="#d9e2ea" stroke-width="1"/>
+
+  <g filter="url(#softShadow)">
+    <rect class="panel" x="46" y="118" width="240" height="318" rx="8"/>
+    <rect class="panel" x="330" y="118" width="240" height="318" rx="8"/>
+    <rect class="panel" x="614" y="118" width="240" height="318" rx="8"/>
+  </g>
+
+  <text class="label" x="66" y="78">Evidence</text>
+  <text class="small" x="66" y="103">measurements + structure</text>
+  <text class="label" x="350" y="78">Uncertainty</text>
+  <text class="small" x="350" y="103">posterior beliefs</text>
+  <text class="label" x="634" y="78">Decisions</text>
+  <text class="small" x="634" y="103">actions under risk</text>
+
+  <path class="flow" d="M286 277 H320"/>
+  <path class="flow" d="M570 277 H604"/>
+
+  <g transform="translate(70 148)">
+    <text class="small" x="0" y="0">noisy observations</text>
+    <path class="axis" d="M6 150 H186"/>
+    <path class="axis" d="M6 150 V30"/>
+    <path d="M14 106 C34 82 54 84 74 100 C96 118 114 58 134 70 C152 81 164 102 184 52"
+          fill="none" stroke="#1f4f6f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M14 88 C36 58 58 62 80 84 C101 105 112 34 136 44 C158 55 169 80 184 35
+             L184 78 C166 126 151 111 134 96 C115 81 101 145 76 122 C53 101 35 108 14 130 Z"
+          fill="url(#bandGradient)"/>
+    <path d="M14 106 C34 82 54 84 74 100 C96 118 114 58 134 70 C152 81 164 102 184 52"
+          fill="none" stroke="#1f4f6f" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#1c7772" stroke="#ffffff" stroke-width="2">
+      <circle cx="23" cy="111" r="6"/>
+      <circle cx="45" cy="88" r="6"/>
+      <circle cx="68" cy="97" r="6"/>
+      <circle cx="96" cy="119" r="6"/>
+      <circle cx="117" cy="55" r="6"/>
+      <circle cx="147" cy="78" r="6"/>
+      <circle cx="174" cy="58" r="6"/>
+    </g>
+    <rect x="0" y="184" width="190" height="36" rx="8" fill="#eef5f7" stroke="#d9e2ea"/>
+    <text class="micro" x="16" y="207">physics, sensing, priors</text>
+    <path d="M20 264 H170" stroke="#d9e2ea" stroke-width="1.4"/>
+    <circle cx="50" cy="264" r="17" fill="#ffffff" stroke="#1c7772" stroke-width="2"/>
+    <circle cx="112" cy="264" r="17" fill="#ffffff" stroke="#653b7a" stroke-width="2"/>
+    <path d="M67 264 H95" stroke="#526271" stroke-width="2"/>
+    <text class="micro" x="31" y="306">data</text>
+    <text class="micro" x="93" y="306">model</text>
+  </g>
+
+  <g transform="translate(354 148)">
+    <text class="math" x="0" y="10" textLength="202" lengthAdjust="spacingAndGlyphs">p(&#952;|D) &#8733; p(D|&#952;)p(&#952;)</text>
+    <rect x="0" y="48" width="192" height="74" rx="8" fill="#f7f3fa" stroke="#e0d5e8"/>
+    <text class="small" x="18" y="79">update beliefs</text>
+    <text class="micro" x="18" y="103">parameters, states, predictions</text>
+    <path class="axis" d="M6 252 H186"/>
+    <path class="axis" d="M6 252 V145"/>
+    <path d="M20 252 C42 248 52 226 68 194 C88 154 115 154 134 194 C150 224 164 246 184 252 Z"
+          fill="#653b7a" fill-opacity="0.20"/>
+    <path d="M20 252 C42 248 52 226 68 194 C88 154 115 154 134 194 C150 224 164 246 184 252"
+          fill="none" stroke="#653b7a" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M62 252 C73 224 82 204 101 204 C120 204 129 224 140 252"
+          fill="#1f4f6f" fill-opacity="0.16"/>
+    <path d="M101 252 V158" stroke="#653b7a" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <circle cx="101" cy="158" r="5" fill="#653b7a"/>
+    <g fill="#1f4f6f" fill-opacity="0.55">
+      <circle cx="57" cy="226" r="3"/>
+      <circle cx="72" cy="203" r="3"/>
+      <circle cx="86" cy="184" r="3"/>
+      <circle cx="103" cy="173" r="3"/>
+      <circle cx="119" cy="184" r="3"/>
+      <circle cx="135" cy="207" r="3"/>
+      <circle cx="151" cy="233" r="3"/>
+    </g>
+    <text class="micro" x="42" y="292">credible range</text>
+  </g>
+
+  <g transform="translate(638 148)">
+    <text class="small" x="0" y="0">decision context</text>
+    <rect x="0" y="26" width="192" height="108" rx="8" fill="url(#decisionGradient)" stroke="#ead8ca"/>
+    <circle cx="48" cy="80" r="26" fill="#ffffff" stroke="#b35417" stroke-width="2.4"/>
+    <path d="M48 58 V80 L68 89" fill="none" stroke="#b35417" stroke-width="3" stroke-linecap="round"/>
+    <path d="M100 54 H168" stroke="#526271" stroke-width="7" stroke-linecap="round"/>
+    <path d="M100 82 H152" stroke="#1c7772" stroke-width="7" stroke-linecap="round"/>
+    <path d="M100 110 H132" stroke="#653b7a" stroke-width="7" stroke-linecap="round"/>
+    <text class="micro" x="100" y="42">risk</text>
+    <text class="micro" x="100" y="148">constraints + objectives</text>
+    <rect x="0" y="184" width="192" height="92" rx="8" fill="#ffffff" stroke="#d9e2ea"/>
+    <text class="micro" x="18" y="210">candidate actions</text>
+    <circle cx="28" cy="239" r="9" fill="#1f4f6f"/>
+    <circle cx="74" cy="239" r="9" fill="#1c7772"/>
+    <circle cx="120" cy="239" r="9" fill="#b35417"/>
+    <path d="M28 239 C46 216 87 212 120 239" fill="none" stroke="#526271" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M154 222 L176 239 L154 256 Z" fill="#ffffff" stroke="#b35417" stroke-width="2"/>
+    <text class="micro" x="15" y="314">transparent tradeoffs</text>
+  </g>
+
+  <g>
+    <rect x="302" y="252" width="40" height="50" rx="20" fill="#ffffff" stroke="#d9e2ea"/>
+    <circle cx="322" cy="277" r="5" fill="#526271"/>
+    <rect x="586" y="252" width="40" height="50" rx="20" fill="#ffffff" stroke="#d9e2ea"/>
+    <circle cx="606" cy="277" r="5" fill="#526271"/>
+  </g>
+
+  <text class="small" x="450" y="492" text-anchor="middle">Quantify uncertainty. Keep assumptions visible. Inform decisions.</text>
+</svg>

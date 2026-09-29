@@ -17,7 +17,26 @@ UMass Boston assets are stored as `assets/img/umb-logo-blue.svg`, `assets/img/um
 
 ## Local Preview
 
-If you have Ruby and Bundler installed:
+Use Ruby 3.3 for the local GitHub Pages environment. macOS's bundled Ruby 2.6
+cannot install current dependencies such as `ffi`.
+
+On macOS with Homebrew, install Ruby and select it in the current terminal:
+
+```bash
+brew install ruby@3.3
+export PATH="$(brew --prefix ruby@3.3)/bin:$PATH"
+ruby --version
+```
+
+From the repository directory, install dependencies and check the build:
+
+```bash
+bundle config set --local path vendor/bundle
+bundle install
+bundle exec jekyll build
+```
+
+Start the local preview:
 
 ```bash
 bundle exec jekyll serve
