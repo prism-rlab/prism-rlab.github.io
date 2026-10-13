@@ -119,15 +119,33 @@ a:hover {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.82fr);
+  /* Match the images' natural heights without stretching either image. */
+  grid-template-columns: minmax(0, 1.687fr) minmax(0, 1fr);
   align-items: center;
-  gap: 2.5rem;
-  padding: clamp(2rem, 3.5vw, 3rem) 0;
+  gap: 1rem 2rem;
+  padding: 1.5rem 0;
 }
 
-.hero-copy,
-.hero-visual {
+.hero-brand,
+.hero-intro {
   min-width: 0;
+}
+
+.hero-affiliation,
+.hero-intro,
+.hero-highlights {
+  grid-column: 1 / -1;
+}
+
+.hero .hero-affiliation {
+  margin: 0;
+}
+
+.hero-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
 
 .eyebrow {
@@ -177,23 +195,25 @@ h3 {
 }
 
 .hero-logo {
-  width: min(100%, 680px);
+  width: 100%;
   height: auto;
-  margin: 0 0 1.25rem;
+  margin: 0;
 }
 
 .lede {
   max-width: 690px;
   margin: 0;
   color: #2f4050;
-  font-size: 1.125rem;
+  font-size: 1rem;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-top: 1.5rem;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  margin: 0;
+  font-size: 0.9rem;
 }
 
 .button {
@@ -222,15 +242,9 @@ h3 {
   color: var(--ink);
 }
 
-.hero-visual {
-  display: grid;
-  gap: 1rem;
-  place-items: center;
-  overflow: hidden;
-}
-
 .hero-figure {
-  width: min(100%, 560px);
+  width: 100%;
+  min-width: 0;
   margin: 0;
   overflow: hidden;
   border: 1px solid rgba(20, 33, 43, 0.12);
@@ -277,7 +291,7 @@ h3 {
 }
 
 .hero-highlights {
-  width: min(100%, 560px);
+  width: 100%;
   max-width: 100%;
   min-width: 0;
   overflow: hidden;
@@ -329,7 +343,7 @@ h3 {
 }
 
 .hero-highlight-carousel .highlight-card {
-  flex-basis: 245px;
+  flex-basis: max(200px, calc((100% - 3rem) / 5));
 }
 
 .highlight-card a {
@@ -370,7 +384,7 @@ h3 {
 
 .hero-highlight-carousel .highlight-copy h3 {
   margin: 0;
-  font-size: 0.98rem;
+  font-size: 0.92rem;
   line-height: 1.25;
 }
 
@@ -710,6 +724,83 @@ h3 {
   margin-top: 0.55rem;
 }
 
+/* A compact bibliography with readable metadata and clear topic boundaries. */
+.publications-page .page-hero {
+  padding: 1.5rem 0;
+}
+
+.publications-page .page-hero .container {
+  max-width: 1120px;
+}
+
+.publications-page .page-hero .eyebrow {
+  margin-bottom: 0.4rem;
+}
+
+.publications-page .page-hero h1 {
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  line-height: 1.15;
+}
+
+.publications-page .page-hero p:last-child {
+  max-width: 100ch;
+  margin: 0.65rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.publications-page .section {
+  padding: 1.5rem 0 2rem;
+}
+
+.publications-page .publication-groups {
+  gap: 1.5rem;
+}
+
+.publications-page .publication-topic-heading {
+  max-width: none;
+  margin-bottom: 0.25rem;
+}
+
+.publications-page .publication-topic-heading h2 {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  line-height: 1.25;
+}
+
+.publications-page .publication-topic-heading p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.publications-page .publication-list {
+  gap: 0;
+}
+
+.publications-page .publication {
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.9rem 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.publications-page .publication h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.publications-page .publication p {
+  margin: 0.2rem 0 0;
+}
+
+.publications-page .pub-links {
+  gap: 0.85rem;
+  margin-top: 0.35rem;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -790,7 +881,6 @@ h3 {
     padding-bottom: 0.25rem;
   }
 
-  .hero-grid,
   .affiliation-grid,
   .split,
   .research-row,
@@ -803,8 +893,19 @@ h3 {
   }
 
   .hero-grid {
-    gap: 2rem;
-    padding: 2rem 0;
+    gap: 1rem;
+  }
+
+  .hero-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero-brand,
+  .hero-figure {
+    width: min(100%, 560px);
+    justify-self: center;
   }
 
   .card-grid,
@@ -831,6 +932,10 @@ h3 {
     width: min(76vw, 230px);
   }
 
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
   .hero-actions,
   .button {
     width: 100%;
@@ -850,5 +955,10 @@ h3 {
   .person-card img {
     width: 120px;
     height: 120px;
+  }
+
+  .publications-page .publication {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 }

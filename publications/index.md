@@ -1,5 +1,6 @@
 ---
 title: Publications
+body_class: publications-page
 description: Selected publications from PRISM Lab.
 ---
 
