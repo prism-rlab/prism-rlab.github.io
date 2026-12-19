@@ -1,0 +1,4 @@
+{% for key in include.ids %}
+  {% assign paper = papers | where: "id", key | first %}
+  <a href="{{ '/publications/' | relative_url }}#{{ paper.id }}">{{ paper.title }} ({{ paper.year }})</a>
+{% endfor %}

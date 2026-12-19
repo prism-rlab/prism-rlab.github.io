@@ -1,7 +1,30 @@
-- date: 2026-07-28
-  title: PRISM Lab website launched
-  summary: The PRISM Lab begins its web presence as a home for research, people, publications, and opportunities.
-
-- date: 2026-07-28
-  title: PRISM is growing
-  summary: Prospective students interested in probabilistic machine learning, physics-guided AI, remote sensing, and intelligent systems are encouraged to get in touch.
+- date: October 2026
+  title: Learning missing equations from partial observations
+  summary: A paper in Transactions on Machine Learning Research describes how to use a sequence of observations to estimate hidden states and learn missing terms in a physical model.
+  featured: true
+  paper: smoother
+- date: Fall 2026
+  title: Alexandra R. Freeman joins PRISM
+  summary: Alexandra began her PhD in Computational Sciences in fall 2026. She studies generative flow networks and reinforcement learning with Tales Imbiriba and Rahul Kulkarni.
+  url: /people/
+  featured: true
+  label: Meet the team
+- date: July 2026
+  title: PRISM launches its website
+  summary: Students and collaborators can now explore the lab’s projects and selected papers in one place.
+  url: /research/
+  label: Explore research
+- date: May 2026
+  title: Two papers on interference localization at ICASSP
+  summary: Luis González-Gudiño led a study on where a receiver should sample next and co-authored a second paper on combining a neural network with a radio propagation model.
+  featured: true
+  paper: active
+- date: March 2026
+  title: Bayesian clustering for federated learning
+  summary: Peng Wu, Tales Imbiriba and Pau Closas describe how to group clients with different data distributions in IEEE Transactions on Pattern Analysis and Machine Intelligence.
+  paper: clustered
+- date: "2025"
+  title: Undergraduate research at the UMass Boston showcase
+  summary: Sawyer B. Bowerman presented his work on detecting and tracking extracellular vesicles with computer vision at the College of Science and Mathematics showcase.
+  url: /people/
+  label: Student research

@@ -1,15 +1,12 @@
 {% assign person = include.person %}
-<article class="person-card">
-  <img src="{{ person.image | relative_url }}" alt="">
+<article class="person-card{% unless person.image %} text-only{% endunless %}">
+  {% if person.image %}<img src="{{ person.image | relative_url }}" alt="">{% endif %}
   <div>
-    <p class="person-role">{{ person.role }}</p>
     <h3>{{ person.name }}</h3>
-    <p class="person-title">{{ person.program }}</p>
-    {% if person.status %}<p class="person-status">{{ person.status }}</p>{% endif %}
+    <p class="person-role">{{ person.program }}{% if person.status %} · {{ person.status }}{% endif %}</p>
     {% if person.bio %}<p>{{ person.bio }}</p>{% endif %}
-    <div class="person-links">
-      {% if person.website %}<a href="{{ person.website }}">Website</a>{% endif %}
-      {% if person.github %}<a href="{{ person.github }}">GitHub</a>{% endif %}
-    </div>
+    {% if person.paper %}<a href="{{ '/publications/' | relative_url }}#{{ person.paper }}">Read the paper →</a>{% endif %}
+    {% if person.website %}<a href="{{ person.website }}">Website</a>{% endif %}
+    {% if person.github %}<a href="{{ person.github }}">GitHub</a>{% endif %}
   </div>
 </article>

@@ -1,0 +1,15 @@
+<div class="section-title">
+  <h2>Selected funded projects</h2>
+</div>
+<p>These collaborations span Tales Imbiriba’s work at UMass Boston and earlier appointments. Roles below refer to Imbiriba.</p>
+<div class="card-grid">
+  {% for project in site.data.projects %}
+    <article class="theme-card">
+      <p class="eyebrow">{{ project.sponsor }}</p>
+      <h3>{{ project.title }}</h3>
+      <strong>{{ project.role }}</strong>
+      <p>{{ project.description }}</p>
+      <a href="{{ '/publications/' | relative_url }}#{{ project.paper }}">Related publication →</a>
+    </article>
+  {% endfor %}
+</div>

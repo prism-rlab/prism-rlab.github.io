@@ -1,12 +1,13 @@
 title: PRISM Lab
 tagline: Probabilistic Intelligent Systems and Machine Learning
-description: Research lab developing probabilistic and machine learning methods for intelligent systems that reason under uncertainty.
+description: Physics-guided machine learning, Bayesian inference and decision-making under uncertainty at UMass Boston.
 url: "https://prism-rlab.github.io"
 baseurl: ""
 author:
   name: Tales Imbiriba
   title: Assistant Professor, Department of Computer Science, University of Massachusetts Boston
-  email: ""
+  email: tales.imbiriba@umb.edu
+  scholar: "https://scholar.google.com/citations?user=jYxVQtkAAAAJ"
   website: "https://talesimbiriba.github.io"
   github: "https://github.com/talesimbiriba"
 

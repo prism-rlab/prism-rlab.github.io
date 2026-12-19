@@ -1,35 +1,27 @@
-- title: Probabilistic Machine Learning
-  summary: Bayesian inference, recursive estimation, online learning, and uncertainty-aware modeling for systems that must adapt as data changes over time.
-  topics:
-    - Bayesian inference
-    - Online learning
-    - Recursive Bayesian estimation
-    - Particle filtering
-- title: Physics-Guided Machine Learning
-  summary: Hybrid models that combine first-principle structure with data-driven components while preserving the physical meaning of latent states.
-  topics:
-    - Physics-guided learning
-    - Data assimilation
-    - Neural operators
-    - Dynamical systems
-- title: Human-Centered Technologies
-  summary: Machine learning and sensing methods for health and wellbeing, including wearable biosensing, active learning, and physiological modeling.
-  topics:
-    - Wearable biosensing
-    - Active learning
-    - Physiological systems
-    - Human-centered AI
-- title: Remote Sensing and Environmental Monitoring
-  summary: Statistical learning for hyperspectral imaging, water mapping, spectral unmixing, and sensing systems for sustainability.
-  topics:
-    - Hyperspectral imaging
-    - Spectral unmixing
-    - Water mapping
-    - Multi-temporal fusion
-- title: Resilient and Secure Intelligent Systems
-  summary: Distributed and probabilistic AI methods for enhanced security, including robust navigation, RF threat localization, and radar networks.
-  topics:
-    - Distributed AI
-    - Robust navigation
-    - RF sensing
-    - Cognitive radar
+- id: physics
+  title: Physics-guided machine learning
+  question: When can we recover a physical quantity that no sensor measures directly?
+  summary: For navigation and tracking, Tales Imbiriba and collaborators developed augmented physics-based models. They used a learned correction to account for missing dynamics while a Bayesian filter estimated physical quantities such as position and velocity.
+  example: In a separate study of a neuron model, the team observed the membrane voltage and two of three gating variables. Alternating between state estimation and model learning recovered the unobserved variable on a trajectory with new initial conditions.
+  ongoing: Tales Imbiriba and Luis González-Gudiño are investigating which parts of the physics are necessary for that recovery. Different models can fit the same measurements while disagreeing about the hidden state.
+  figure: operators
+  caption: In related work, the team developed semilinear neural operators to predict how a system evolves and update the prediction as observations arrive.
+  papers: [partial, operators, tracking]
+- id: adaptive
+  title: Adaptive probabilistic learning
+  question: How much of the past should a model remember when its environment changes?
+  summary: We update predictions and their uncertainty as new measurements arrive, even when the process generating the data changes.
+  example: A radio interference map can become misleading as soon as a transmitter moves. Averaging in more observations from the old location can make the estimate more confident and less accurate. We study when to discount past measurements and how to adapt the map as the source moves.
+  ongoing: In the RESILIENT project, we study how to update a spatial model in a single pass through the data. Luis González-Gudiño studies gradual drift and sudden changes. Narin Rahimzadeh studies how to estimate interference fields and track their sources in cities.
+  figure: fusion
+  caption: Bayesian fusion with shared priors accounts for information that local estimates have in common.
+  papers: [fusion, clustered, hybrid]
+- id: decisions
+  title: Learning and decision-making under uncertainty
+  question: Which measurement would change what we do next?
+  summary: We study how to choose observations when measurements cost time or resources and only some uncertainties affect a decision.
+  example: To locate a source of radio interference, a mobile receiver must choose where to measure next. In work led by Luis González-Gudiño, we used Bayesian optimization to plan a path based on what the receiver could learn at candidate locations.
+  ongoing: We ask when two plausible models lead to the same decision, even if observations cannot distinguish the models themselves. Alexandra R. Freeman also studies how uncertainty in rewards affects the choices of generative models.
+  figure: active
+  caption: Alternative sensing paths collect different evidence about the location of an interference source.
+  papers: [active, tms]

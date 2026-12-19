@@ -1,40 +1,24 @@
 ---
 title: Contact
-description: Contact PRISM Lab.
+description: Contact Tales Imbiriba about research, collaboration or joining PRISM at UMass Boston.
 ---
-
 <section class="page-hero">
   <div class="container">
-    <p class="eyebrow">Contact</p>
-    <h1>Connect with PRISM.</h1>
-    <p>PRISM Lab is based in the Department of Computer Science at the University of Massachusetts Boston.</p>
+    <h1>Contact PRISM</h1>
+    <p>For research inquiries and collaborations, email lab director Tales Imbiriba at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="container contact-grid">
-    <article class="contact-card">
-      <img class="contact-logo" src="{{ '/assets/img/umb-logo-blue.svg' | relative_url }}" alt="UMass Boston">
-      <h2>Lab Director</h2>
-      <p><strong>Tales Imbiriba</strong></p>
-      <p>Assistant Professor<br>Department of Computer Science<br>University of Massachusetts Boston</p>
-      <a class="text-link" href="https://talesimbiriba.github.io">Personal website</a>
-    </article>
-    <article class="contact-card">
-      <h2>Prospective Students</h2>
-      <p>If your interests connect with probabilistic machine learning, physics-guided AI, sensing, remote sensing, or intelligent systems, please reach out with a short note about your background and research interests.</p>
-    </article>
+<section class="section container split">
+  <div>
+    <h2>Interested in joining the lab?</h2>
+    <p>We welcome inquiries from undergraduate and graduate students. In a short email, tell us about your background, a question you would like to study and how it connects to <a href="{{ '/research/' | relative_url }}">our research</a>.</p>
+    <p>For example, you might describe a system you want to model, what you can measure and what you hope to infer.</p>
+    <a class="button primary" href="mailto:{{ site.author.email }}">Email Tales Imbiriba</a>
   </div>
-</section>
-
-<section class="section section-muted">
-  <div class="container campus-feature">
-    <img src="{{ '/assets/img/umb-welcome.jpg' | relative_url }}" alt="UMass Boston interior welcome banner">
-    <div>
-      <p class="eyebrow">Location</p>
-      <h2>UMass Boston</h2>
-      <p>PRISM is located within the Department of Computer Science at the University of Massachusetts Boston.</p>
-      <a class="button secondary" href="https://www.umb.edu/academics/csm/computer-science/">Department Website</a>
-    </div>
+  <div class="callout">
+    <img class="contact-logo" src="{{ '/assets/img/umb-logo-blue.svg' | relative_url }}" alt="UMass Boston">
+    <h3>Department of Computer Science</h3>
+    <p>University of Massachusetts Boston<br>Boston, Massachusetts</p>
+    <a href="https://www.umb.edu/academics/csm/computer-science/">Department website →</a>
   </div>
 </section>

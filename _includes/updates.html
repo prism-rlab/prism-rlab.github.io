@@ -1,0 +1,16 @@
+<div class="news-list{% if page.title == "News" %} wide{% endif %}">
+  {% assign updates = site.data.news %}
+  {% if include.featured %}{% assign updates = updates | where_exp: "entry", "entry.featured == true" %}{% endif %}
+  {% for item in updates %}
+    <article class="news-item">
+      <span class="eyebrow">{{ item.date }}</span>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.summary }}</p>
+      {% if item.paper %}
+        <a href="{{ '/publications/' | relative_url }}#{{ item.paper }}">View publication →</a>
+      {% else %}
+        <a href="{{ item.url | relative_url }}">{{ item.label }} →</a>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>

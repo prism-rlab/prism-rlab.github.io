@@ -3,8 +3,7 @@ director:
     role: Lab Director
     title: Assistant Professor
     program: Department of Computer Science, University of Massachusetts Boston
-    status:
-    bio: Research interests include Bayesian inference, online learning, and physics-guided machine learning, with applications in human-centered technologies, remote sensing, and enhanced security technologies.
+    bio: Tales founded PRISM at UMass Boston. His research connects recursive Bayesian estimation with physics-guided learning for dynamical systems.
     website: https://talesimbiriba.github.io
     github: https://github.com/talesimbiriba
     image: /assets/img/tales-imbiriba.jpg
@@ -13,65 +12,44 @@ phd_students:
   - name: Luis González-Gudiño
     role: PhD Student
     program: Computer Science PhD Program
-    status: Enrolled since 2025
-    bio:
-    website:
-    github:
+    status: Since spring 2025
+    bio: Luis studies when physical states can be recovered from indirect measurements. He led our ICASSP work on active jammer localization and develops adaptive Bayesian methods for changing radio fields.
+    paper: active
     image: /assets/img/luis-gonzalez-gudino.jpg
 
   - name: Alexandra R. Freeman
     role: PhD Student
     program: Computational Sciences Program
-    status: Joining in Fall 2026
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
+    status: Since fall 2026
+    bio: Alexandra studies generative flow networks and reinforcement learning, with a focus on uncertain rewards. Tales Imbiriba and Rahul Kulkarni co-advise Alexandra.
 
   - name: Narin Rahimzadeh
     role: PhD Student
     program: Computer Science PhD Program
-    status: Joining in Fall 2026
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
+    status: Since spring 2026
+    bio: Narin uses foundation models to estimate and track radio interference in cities. A second project explores the dynamics of algal blooms.
 
 masters_students:
   - name: VS Praneeth Lnu
     role: MS Student
     program: Computer Science Master's Program
-    status:
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
 
 undergraduate_students:
   - name: Kenneth Chen
     role: Undergraduate Student
     program: Computer Science
-    status:
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
+    status: Since spring 2026
+    bio: Kenneth uses Koopman operators to study how movement dynamics vary with behavioral patterns in autistic youth.
 
   - name: Vinay R. Kulkarni
     role: Undergraduate Student
     program: Computer Science
-    status:
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
+    status: Since summer 2026
+    bio: Vinay studies how semi-Markov models can use the timing and duration of past events to forecast challenging behaviors in autistic youth.
 
 alumni:
   - name: Sawyer B. Bowerman
     role: Former Undergraduate Student
     program: Computer Science
-    status: Graduated in early 2026
-    bio:
-    website:
-    github:
-    image: /assets/img/member-placeholder.svg
+    status: 2025–2026
+    bio: Sawyer developed computer vision methods to track extracellular vesicles and helped build an urban satellite navigation interference simulator. He presented his work at the 2025 UMass Boston CSM Showcase.

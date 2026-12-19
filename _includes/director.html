@@ -1,0 +1,16 @@
+{% assign director = site.data.people.director.first %}
+<div class="director">
+  <img src="{{ director.image | relative_url }}" alt="Tales Imbiriba">
+  <div>
+    <p class="eyebrow">Founder and director</p>
+    <h2>{{ director.name }}</h2>
+    <p>{{ director.title }}, {{ director.program }}</p>
+    <p>{{ director.bio }}</p>
+    <div class="person-links">
+      <a href="{{ director.website }}">Personal site</a>
+      <a href="{{ site.author.scholar }}">Google Scholar</a>
+      <a href="{{ director.github }}">GitHub</a>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    </div>
+  </div>
+</div>

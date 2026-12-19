@@ -1,0 +1,4 @@
+{% assign papers = "" | split: "," %}
+{% for group in site.data.publications.groups %}
+  {% assign papers = papers | concat: group.papers %}
+{% endfor %}

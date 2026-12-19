@@ -1,0 +1,15 @@
+- title: Jamming-resilient satellite navigation
+  sponsor: National Science Foundation · RESILIENT
+  role: Co-PI and lead of the UMass Boston subaward
+  description: The UMass Boston team studies how to map changing radio interference and locate its sources from limited measurements. Luis González-Gudiño and Narin Rahimzadeh work on adaptive estimation and tracking.
+  paper: active
+- title: Wearable sensing and behavior
+  sponsor: NIH R01 · 2022–2025
+  role: Co-PI
+  description: This collaboration studied whether physiological signals from wearable sensors could help predict the onset of aggressive behavior in autistic youth in inpatient settings.
+  paper: wearable
+- title: Satellite imagery for flood monitoring
+  sponsor: National Geographic Society · 2021
+  role: Co-PI
+  description: The team combined satellite observations taken at different times and resolutions to map changes in surface water. Related work uses earlier observations to interpret each new image.
+  paper: water

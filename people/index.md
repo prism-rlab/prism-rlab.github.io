@@ -1,80 +1,30 @@
 ---
 title: People
-description: People at PRISM Lab.
+description: Meet the PRISM team and explore student research at UMass Boston.
 ---
-
 <section class="page-hero">
   <div class="container">
-    <p class="eyebrow">People</p>
-    <h1>The PRISM Lab community.</h1>
-    <p>PRISM brings together students working across probabilistic modeling, machine learning, intelligent systems, and computational science.</p>
+    <h1>People</h1>
+    <p>Our students work across computer science, computational sciences and physics at UMass Boston.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="container people-section">
-    <h2>Director</h2>
-    <div class="people-grid featured">
-      {% for person in site.data.people.director %}
-      <article class="person-card">
-        <img src="{{ person.image | relative_url }}" alt="">
-        <div>
-          <p class="person-role">{{ person.role }}</p>
-          <h2>{{ person.name }}</h2>
-          <p class="person-title">{{ person.title }}{% if person.program %}, {{ person.program }}{% endif %}</p>
-          {% if person.status %}<p class="person-status">{{ person.status }}</p>{% endif %}
-          {% if person.bio %}<p>{{ person.bio }}</p>{% endif %}
-          <div class="person-links">
-            {% if person.website %}<a href="{{ person.website }}">Website</a>{% endif %}
-            {% if person.github %}<a href="{{ person.github }}">GitHub</a>{% endif %}
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section section-muted">
-  <div class="container people-section">
-    <h2>PhD Students</h2>
-    <div class="people-grid">
-      {% for person in site.data.people.phd_students %}
-        {% include person-card.html person=person %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container people-section">
-    <h2>Master's Student</h2>
-    <div class="people-grid compact">
-      {% for person in site.data.people.masters_students %}
-        {% include person-card.html person=person %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section section-muted">
-  <div class="container people-section">
-    <h2>Undergraduate Students</h2>
-    <div class="people-grid compact">
-      {% for person in site.data.people.undergraduate_students %}
-        {% include person-card.html person=person %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container people-section">
-    <h2>Alumni</h2>
-    <div class="people-grid compact">
-      {% for person in site.data.people.alumni %}
-        {% include person-card.html person=person %}
-      {% endfor %}
-    </div>
-  </div>
-</section>
+<div class="container team">
+  <section>{% include director.html %}</section>
+  {% assign groups = "phd_students|masters_students|undergraduate_students|alumni" | split: "|" %}
+  {% assign titles = "PhD students|Master’s students|Undergraduate students|Alumni" | split: "|" %}
+  {% for group in groups %}
+    <section>
+      <h2>{{ titles[forloop.index0] }}</h2>
+      <div class="people-grid">
+        {% for person in site.data.people[group] %}
+          {% include person-card.html person=person %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+  <section>
+    <h2>Research mentoring</h2>
+    <p>Students work with the director in individual meetings to develop questions, test ideas and write papers. For example, Luis González-Gudiño led the development of a Bayesian method for adapting radio maps as interference sources move.</p>
+    <a href="{{ '/contact/' | relative_url }}">Interested in joining PRISM? →</a>
+  </section>
+</div>

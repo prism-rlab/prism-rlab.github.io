@@ -1,24 +1,11 @@
 ---
 title: News
-description: News and updates from PRISM Lab.
+description: Publications and student milestones from PRISM at UMass Boston.
 ---
-
 <section class="page-hero">
-  <div class="container">
-    <p class="eyebrow">News</p>
-    <h1>Updates from the lab.</h1>
-    <p>Use this page for announcements, papers, grants, talks, student milestones, and recruiting updates.</p>
-  </div>
+  <div class="container"><h1>Lab news</h1></div>
 </section>
-
-<section class="section">
-  <div class="container news-list wide">
-    {% for item in site.data.news %}
-      <article class="news-item">
-        <time datetime="{{ item.date }}">{{ item.date | date: "%B %-d, %Y" }}</time>
-        <h2>{{ item.title }}</h2>
-        <p>{{ item.summary }}</p>
-      </article>
-    {% endfor %}
-  </div>
+<section class="section container">
+  <h2 class="sr-only">Publications and student milestones</h2>
+  {% include updates.html %}
 </section>
